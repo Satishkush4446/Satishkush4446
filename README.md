@@ -18,7 +18,7 @@ Frontend & WordPress Web Developer with **4 years of experience** building, main
 
 I work across the full website lifecycle — from React/JS frontend implementation and custom WordPress development to hosting, CI/CD deployments, Core Web Vitals optimization, and technical SEO.
 
-📍 Faridabad, Haryana, India · Open to remote frontend and web development opportunities.
+📍 Faridabad, Haryana, India · Open to remote frontend & web development opportunities and relocation to Luxembourg (work authorization required).
 
 ## SELECTED IMPACT
 
